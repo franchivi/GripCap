@@ -183,7 +183,7 @@ function LegalFooter() {
           ))}
         </ul>
         <div className="mt-8 border-t border-ink-border pt-6 text-center text-xs text-zinc-600">
-          © {new Date().getFullYear()} {COMPANY.brand} · {COMPANY.holder} · D.N.I. {COMPANY.dni} · Todos los
+          © {new Date().getFullYear()} {COMPANY.brand} · {COMPANY.holder} · Todos los
           derechos reservados.
         </div>
       </div>

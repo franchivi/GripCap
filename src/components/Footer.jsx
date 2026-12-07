@@ -20,7 +20,7 @@ export default function Footer() {
           <p className="mt-3 flex items-start gap-1.5 text-xs text-zinc-500">
             <MapPin size={13} className="mt-0.5 shrink-0 text-zinc-600" />
             <span>
-              {COMPANY.holder} · D.N.I. {COMPANY.dni}
+              {COMPANY.holder}
               <br />
               {ADDRESS_FULL}
             </span>
